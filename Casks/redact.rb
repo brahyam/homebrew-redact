@@ -1,6 +1,6 @@
 cask "redact" do
-  version "0.22.0"
-  sha256 "8fe6230eade74eab0b6e446b9e1773c762801ffa966f978eca222c8f31277a78"
+  version "0.23.0"
+  sha256 "2d41bc4c0e96a5005ab629243ca559b5d4441863f26bdf45adf515b792730b98"
 
   url "https://github.com/brahyam/useredact-releases/releases/download/v#{version}/REDACT_#{version}_aarch64.dmg"
   name "REDACT"
